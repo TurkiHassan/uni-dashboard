@@ -1,9 +1,9 @@
 window.DATA = {
-  "updated": "29 نوفمبر 2026 — 7:10 م",
-  "updatedISO": "2026-11-29T16:10:13Z",
+  "updated": "2 ديسمبر 2026 — 7:06 م",
+  "updatedISO": "2026-12-02T16:06:27Z",
   "sync": {
     "status": "ok",
-    "timestamp": "2026-11-29T16:10:13Z",
+    "timestamp": "2026-12-02T16:06:27Z",
     "message": "مزامنة تلقائية من Blackboard Ultra (كل ٧٢ ساعة)"
   },
   "courses": [
@@ -136,43 +136,52 @@ window.DATA = {
   "grades": {
     "status": "OK",
     "message": "اكتمل التحقق من تقديرات جميع المقررات.",
-    "lastAttemptAt": "2026-11-29T19:10:13+03:00",
-    "lastSuccessAt": "2026-11-29T19:10:13+03:00",
+    "lastAttemptAt": "2026-12-02T19:06:27+03:00",
+    "lastSuccessAt": "2026-12-02T19:06:27+03:00",
     "courses": {
       "_203638_1": {
         "name": "أساسيات الذكاء الاصطناعي 601",
         "code": "481_CSC601_28227_1_231_18",
         "status": "OK",
-        "lastAttemptAt": "2026-11-29T19:10:13+03:00",
-        "lastSuccessAt": "2026-11-29T19:10:13+03:00",
+        "lastAttemptAt": "2026-12-02T19:06:27+03:00",
+        "lastSuccessAt": "2026-12-02T19:06:27+03:00",
         "count": 3
       },
       "_203644_1": {
         "name": "البرمجة المتقدمة وإطارات برمجة 605",
         "code": "481_CSC605_28262_1_228_18",
         "status": "OK",
-        "lastAttemptAt": "2026-11-29T19:10:13+03:00",
-        "lastSuccessAt": "2026-11-29T19:10:13+03:00",
-        "count": 5
+        "lastAttemptAt": "2026-12-02T19:06:27+03:00",
+        "lastSuccessAt": "2026-12-02T19:06:27+03:00",
+        "count": 6
       },
       "_203640_1": {
         "name": "الرياضيات الحاسوبية 602",
         "code": "481_CSC602_28261_1_227_18",
         "status": "OK",
-        "lastAttemptAt": "2026-11-29T19:10:13+03:00",
-        "lastSuccessAt": "2026-11-29T19:10:13+03:00",
+        "lastAttemptAt": "2026-12-02T19:06:27+03:00",
+        "lastSuccessAt": "2026-12-02T19:06:27+03:00",
         "count": 5
       },
       "_203650_1": {
         "name": "طرق بحث 608",
         "code": "481_CSC608_28263_1_229_18",
         "status": "OK",
-        "lastAttemptAt": "2026-11-29T19:10:13+03:00",
-        "lastSuccessAt": "2026-11-29T19:10:13+03:00",
+        "lastAttemptAt": "2026-12-02T19:06:27+03:00",
+        "lastSuccessAt": "2026-12-02T19:06:27+03:00",
         "count": 5
       }
     },
-    "changes": [],
+    "changes": [
+      {
+        "id": "f5cc3a921aa15b7bcf4489dc",
+        "course": "أساسيات الذكاء الاصطناعي 601",
+        "item": "Project 1 1 attempt submitted",
+        "old": "",
+        "new": "20 / 20",
+        "kind": "new"
+      }
+    ],
     "items": [
       {
         "id": "81c733563550a58a6583d271",
@@ -186,35 +195,35 @@ window.DATA = {
         "score": 19.0,
         "maximum": 20.0,
         "pct": 95.0,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
-        "id": "e6bd31b0245138689855bc10",
+        "id": "f5cc3a921aa15b7bcf4489dc",
         "courseId": "_203638_1",
         "course": "أساسيات الذكاء الاصطناعي 601",
         "code": "481_CSC601_28227_1_231_18",
-        "item": "Project 1",
+        "item": "Project 1 1 attempt submitted",
         "due": "10/8/26",
         "status": "Graded",
         "grade": "20 / 20",
         "score": 20.0,
         "maximum": 20.0,
         "pct": 100.0,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
-        "id": "a28fc0ce66b368dfb60d7d6c",
+        "id": "e4ef5aac20cb10662ed20f01",
         "courseId": "_203638_1",
         "course": "أساسيات الذكاء الاصطناعي 601",
         "code": "481_CSC601_28227_1_231_18",
-        "item": "Project 2 (undefined Late)",
+        "item": "Project 2 (0 Late)",
         "due": "11/27/26",
         "status": "Draft saved",
         "grade": "",
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "9e5d8aec3670f6b7e9c8b08b",
@@ -228,7 +237,7 @@ window.DATA = {
         "score": 2.9,
         "maximum": 3.0,
         "pct": 96.7,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "6b8eccf754bbe6851aa87706",
@@ -242,7 +251,7 @@ window.DATA = {
         "score": 7.0,
         "maximum": 7.0,
         "pct": 100.0,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "4b767dee0084240315ee4dea",
@@ -256,7 +265,7 @@ window.DATA = {
         "score": 0.0,
         "maximum": 5.0,
         "pct": 0.0,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "a20dcda78a48089520edb751",
@@ -270,7 +279,7 @@ window.DATA = {
         "score": 7.0,
         "maximum": 20.0,
         "pct": 35.0,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "2a890f3e7b86b89fba28693b",
@@ -284,7 +293,21 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
+      },
+      {
+        "id": "f66aabe5972153aff589db94",
+        "courseId": "_203644_1",
+        "course": "البرمجة المتقدمة وإطارات برمجة 605",
+        "code": "481_CSC605_28262_1_228_18",
+        "item": "Quiz 2",
+        "due": "12/1/26",
+        "status": "Submitted",
+        "grade": "",
+        "score": null,
+        "maximum": null,
+        "pct": null,
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "ea10993d291a84b3de7ce0df",
@@ -298,7 +321,7 @@ window.DATA = {
         "score": 10.0,
         "maximum": 10.0,
         "pct": 100.0,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "bca4782a5e4e19685c710c06",
@@ -312,7 +335,7 @@ window.DATA = {
         "score": 22.0,
         "maximum": 30.0,
         "pct": 73.3,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "d29c6ecc91b04adcbce47bff",
@@ -326,7 +349,7 @@ window.DATA = {
         "score": 50.0,
         "maximum": 50.0,
         "pct": 100.0,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "8da2e51222b6f12b64dd54bb",
@@ -340,21 +363,21 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
-        "id": "d7d4a5a5858f62f97cb8404f",
+        "id": "945fbc77134c561553b2a912",
         "courseId": "_203640_1",
         "course": "الرياضيات الحاسوبية 602",
         "code": "481_CSC602_28261_1_227_18",
-        "item": "New Assignment 11/24/26",
+        "item": "New Assignment 11/24/26 1 attempt submitted",
         "due": "12/2/26",
-        "status": "Unopened",
+        "status": "Submitted",
         "grade": "",
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "1fe79c15a789ba4f39754a39",
@@ -368,7 +391,7 @@ window.DATA = {
         "score": 14.5,
         "maximum": 15.0,
         "pct": 96.7,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "4ebed79d82292df4f60a7738",
@@ -382,7 +405,7 @@ window.DATA = {
         "score": 14.0,
         "maximum": 15.0,
         "pct": 93.3,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "554b58bbfc83de234e2a6454",
@@ -396,7 +419,7 @@ window.DATA = {
         "score": 14.5,
         "maximum": 15.0,
         "pct": 96.7,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "4f79e084aa125c2016f81549",
@@ -410,7 +433,7 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       },
       {
         "id": "3ef2bd8fa9cea3a4c06504db",
@@ -424,7 +447,7 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-11-29T19:10:13+03:00"
+        "checkedAt": "2026-12-02T19:06:27+03:00"
       }
     ],
     "source": "Blackboard Ultra"
@@ -479,14 +502,14 @@ window.DATA = {
       "date": "8 سبتمبر 2026 — 8:43 ص"
     },
     {
+      "title": "Extension of Paper 4 Deadline and Presentation Schedule",
+      "course": "طرق بحث 608",
+      "date": "29 نوفمبر 2026 — 7:40 م"
+    },
+    {
       "title": "Important Guidelines for Paper 4 – Review Paper and Presentation",
       "course": "طرق بحث 608",
       "date": "18 نوفمبر 2026 — 5:26 م"
-    },
-    {
-      "title": "Extension of Paper 4 Deadline and Presentation Schedule",
-      "course": "طرق بحث 608",
-      "date": "13 نوفمبر 2026 — 6:47 ص"
     }
   ],
   "studyPlan": [
