@@ -1,9 +1,9 @@
 window.DATA = {
-  "updated": "27 ديسمبر 2026 — 11:34 ص",
-  "updatedISO": "2026-12-27T08:34:59Z",
+  "updated": "30 ديسمبر 2026 — 11:32 ص",
+  "updatedISO": "2026-12-30T08:32:40Z",
   "sync": {
     "status": "ok",
-    "timestamp": "2026-12-27T08:34:59Z",
+    "timestamp": "2026-12-30T08:32:40Z",
     "message": "مزامنة تلقائية من Blackboard Ultra (كل ٧٢ ساعة)"
   },
   "courses": [
@@ -134,46 +134,42 @@ window.DATA = {
   ],
   "tasks": [],
   "grades": {
-    "status": "ERROR",
-    "message": "تعذر التحديث؛ احتُفظ بآخر بيانات محفوظة.",
-    "lastAttemptAt": "2026-12-27T11:34:59+03:00",
-    "lastSuccessAt": "2026-12-26T09:00:55+03:00",
+    "status": "OK",
+    "message": "اكتمل التحقق من تقديرات جميع المقررات.",
+    "lastAttemptAt": "2026-12-30T11:32:40+03:00",
+    "lastSuccessAt": "2026-12-30T11:32:40+03:00",
     "courses": {
       "_203638_1": {
         "name": "أساسيات الذكاء الاصطناعي 601",
         "code": "481_CSC601_28227_1_231_18",
-        "status": "ERROR",
-        "lastAttemptAt": "2026-12-27T11:34:59+03:00",
-        "lastSuccessAt": "2026-12-26T09:00:55+03:00",
-        "count": 5,
-        "message": "لم يكتمل استخراج التقديرات؛ ستبقى البيانات السابقة."
+        "status": "OK",
+        "lastAttemptAt": "2026-12-30T11:32:40+03:00",
+        "lastSuccessAt": "2026-12-30T11:32:40+03:00",
+        "count": 5
       },
       "_203644_1": {
         "name": "البرمجة المتقدمة وإطارات برمجة 605",
         "code": "481_CSC605_28262_1_228_18",
-        "status": "ERROR",
-        "lastAttemptAt": "2026-12-27T11:34:59+03:00",
-        "lastSuccessAt": "2026-12-26T09:00:55+03:00",
-        "count": 6,
-        "message": "لم يكتمل استخراج التقديرات؛ ستبقى البيانات السابقة."
+        "status": "OK",
+        "lastAttemptAt": "2026-12-30T11:32:40+03:00",
+        "lastSuccessAt": "2026-12-30T11:32:40+03:00",
+        "count": 6
       },
       "_203640_1": {
         "name": "الرياضيات الحاسوبية 602",
         "code": "481_CSC602_28261_1_227_18",
-        "status": "ERROR",
-        "lastAttemptAt": "2026-12-27T11:34:59+03:00",
-        "lastSuccessAt": "2026-12-26T09:00:55+03:00",
-        "count": 5,
-        "message": "لم يكتمل استخراج التقديرات؛ ستبقى البيانات السابقة."
+        "status": "OK",
+        "lastAttemptAt": "2026-12-30T11:32:40+03:00",
+        "lastSuccessAt": "2026-12-30T11:32:40+03:00",
+        "count": 5
       },
       "_203650_1": {
         "name": "طرق بحث 608",
         "code": "481_CSC608_28263_1_229_18",
-        "status": "ERROR",
-        "lastAttemptAt": "2026-12-27T11:34:59+03:00",
-        "lastSuccessAt": "2026-12-26T09:00:55+03:00",
-        "count": 5,
-        "message": "لم يكتمل استخراج التقديرات؛ ستبقى البيانات السابقة."
+        "status": "OK",
+        "lastAttemptAt": "2026-12-30T11:32:40+03:00",
+        "lastSuccessAt": "2026-12-30T11:32:40+03:00",
+        "count": 5
       }
     },
     "changes": [],
@@ -190,7 +186,7 @@ window.DATA = {
         "score": 19.0,
         "maximum": 20.0,
         "pct": 95.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "f5cc3a921aa15b7bcf4489dc",
@@ -204,7 +200,7 @@ window.DATA = {
         "score": 20.0,
         "maximum": 20.0,
         "pct": 100.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "a28fc0ce66b368dfb60d7d6c",
@@ -218,7 +214,7 @@ window.DATA = {
         "score": 18.0,
         "maximum": 20.0,
         "pct": 90.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "7b7e34bc9b12c21d8babf698",
@@ -232,7 +228,7 @@ window.DATA = {
         "score": 10.0,
         "maximum": 10.0,
         "pct": 100.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "a86910b8bc069416c194064b",
@@ -246,7 +242,7 @@ window.DATA = {
         "score": 67.0,
         "maximum": 70.0,
         "pct": 95.7,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "4b767dee0084240315ee4dea",
@@ -260,7 +256,7 @@ window.DATA = {
         "score": 5.0,
         "maximum": 5.0,
         "pct": 100.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "9e5d8aec3670f6b7e9c8b08b",
@@ -274,7 +270,7 @@ window.DATA = {
         "score": 2.9,
         "maximum": 3.0,
         "pct": 96.7,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "2a890f3e7b86b89fba28693b",
@@ -288,7 +284,7 @@ window.DATA = {
         "score": 29.0,
         "maximum": 30.0,
         "pct": 96.7,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "6b8eccf754bbe6851aa87706",
@@ -302,7 +298,7 @@ window.DATA = {
         "score": 7.0,
         "maximum": 7.0,
         "pct": 100.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "f66aabe5972153aff589db94",
@@ -316,7 +312,7 @@ window.DATA = {
         "score": 5.0,
         "maximum": 5.0,
         "pct": 100.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "a20dcda78a48089520edb751",
@@ -330,7 +326,7 @@ window.DATA = {
         "score": 7.0,
         "maximum": 20.0,
         "pct": 35.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "ea10993d291a84b3de7ce0df",
@@ -344,7 +340,7 @@ window.DATA = {
         "score": 10.0,
         "maximum": 10.0,
         "pct": 100.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "bca4782a5e4e19685c710c06",
@@ -358,7 +354,7 @@ window.DATA = {
         "score": 22.0,
         "maximum": 30.0,
         "pct": 73.3,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "d29c6ecc91b04adcbce47bff",
@@ -372,7 +368,7 @@ window.DATA = {
         "score": 50.0,
         "maximum": 50.0,
         "pct": 100.0,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "8da2e51222b6f12b64dd54bb",
@@ -386,7 +382,7 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "945fbc77134c561553b2a912",
@@ -400,7 +396,7 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "1fe79c15a789ba4f39754a39",
@@ -414,7 +410,7 @@ window.DATA = {
         "score": 14.5,
         "maximum": 15.0,
         "pct": 96.7,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "4ebed79d82292df4f60a7738",
@@ -428,7 +424,7 @@ window.DATA = {
         "score": 14.0,
         "maximum": 15.0,
         "pct": 93.3,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "554b58bbfc83de234e2a6454",
@@ -442,7 +438,7 @@ window.DATA = {
         "score": 14.5,
         "maximum": 15.0,
         "pct": 96.7,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "4f79e084aa125c2016f81549",
@@ -456,7 +452,7 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       },
       {
         "id": "3ef2bd8fa9cea3a4c06504db",
@@ -470,7 +466,7 @@ window.DATA = {
         "score": null,
         "maximum": null,
         "pct": null,
-        "checkedAt": "2026-12-26T09:00:55+03:00"
+        "checkedAt": "2026-12-30T11:32:40+03:00"
       }
     ],
     "source": "Blackboard Ultra"
@@ -493,7 +489,48 @@ window.DATA = {
       "items": "CSC 608 — 05:00–07:30 م — الموقع 1-4-2-1-19 (تحقق: أعلن الدكتور تغييرها إلى 1-4-2-1-18)"
     }
   ],
-  "announcements": [],
+  "announcements": [
+    {
+      "title": "Pandas topics assignments",
+      "course": "البرمجة المتقدمة وإطارات برمجة 605",
+      "date": "1 نوفمبر 2026 — 10:52 ص"
+    },
+    {
+      "title": "Important Announcement Regarding the Midterm Exam",
+      "course": "البرمجة المتقدمة وإطارات برمجة 605",
+      "date": "10 أكتوبر 2026 — 11:47 ص"
+    },
+    {
+      "title": "Mock Exam",
+      "course": "البرمجة المتقدمة وإطارات برمجة 605",
+      "date": "7 أكتوبر 2026 — 10:01 ص"
+    },
+    {
+      "title": "paper Ideas",
+      "course": "الرياضيات الحاسوبية 602",
+      "date": "26 أكتوبر 2026 — 10:07 ص"
+    },
+    {
+      "title": "Mid-term and Quiz",
+      "course": "الرياضيات الحاسوبية 602",
+      "date": "11 أكتوبر 2026 — 10:07 ص"
+    },
+    {
+      "title": "Attendance",
+      "course": "الرياضيات الحاسوبية 602",
+      "date": "8 سبتمبر 2026 — 8:43 ص"
+    },
+    {
+      "title": "Extension of Paper 4 Deadline and Presentation Schedule",
+      "course": "طرق بحث 608",
+      "date": "29 نوفمبر 2026 — 7:40 م"
+    },
+    {
+      "title": "Important Guidelines for Paper 4 – Review Paper and Presentation",
+      "course": "طرق بحث 608",
+      "date": "18 نوفمبر 2026 — 5:26 م"
+    }
+  ],
   "studyPlan": [
     {
       "day": "الأحد",
